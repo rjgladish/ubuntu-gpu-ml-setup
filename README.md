@@ -1,14 +1,15 @@
 # Ubuntu GPU Machine Learning Setup
+Mods to accommodate 22.04 LTS, older Hardware, devcontainers, and make build targets for librari3s such as BLAS and OpenCV are in the works.
 
-This repository provides a step-by-step guide to setting up a development environment for computer vision and large language models (LLMs) on **Ubuntu 24.04.2 LTS** with **NVIDIA GPU** support.
+This repository provides a step-by-step guides to setting up development environments for computer vision and large language models (LLMs) on **Ubuntu 22.04 LTS/24.04.2 LTS** with **NVIDIA GPU** support.
 
-It includes the installation of NVIDIA drivers, CUDA 12.6, OpenBLAS, cuBLAS, NumPy, SciPy, FilterPy, OpenCV, FFmpeg, PyTorch, llama-cpp-python, and additional libraries in a Python virtual environment.
+It includes the installation of NVIDIA drivers, CUDA OpenBLAS, cuBLAS, NumPy, SciPy, FilterPy, OpenCV, FFmpeg, PyTorch, llama-cpp-python, and additional libraries in a Python virtual environment.
 
 ---
 
 ## ✨ Features
 
-- Installs **CUDA 12.6** and NVIDIA drivers for GPU acceleration.
+- Installs **CUDA** and NVIDIA drivers for GPU acceleration.
 - Configures **OpenBLAS** and **cuBLAS** for optimized numerical computations.
 - Builds **OpenCV 4.11.0** and **FFmpeg 6.1.2** with CUDA support.
 - Installs **PyTorch** and **llama-cpp-python** with GPU acceleration.
